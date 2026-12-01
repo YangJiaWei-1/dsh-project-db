@@ -11,7 +11,12 @@ DSH（DeepSeek Harness）插件，实现「项目数据库」「代码拉取」�
 
 ## 安装
 
-1. 将整个 `dsh-project-db/` 目录放入 DSH profile 的插件位置（或通过 DSH 插件管理安装本地 bundle）。
+1. 获取并安装安装包，三选一：
+   - **从 Release 下载（推荐）**：打开 <https://github.com/YangJiaWei-1/dsh-project-db/releases/latest>，下载 `dsh-project-db-<版本>.tgz`，在 DSH「插件管理」里以**本地 bundle / 本地包**方式安装。
+   - **手动写 profile（等效）**：把 tgz 放到本机一个固定绝对路径，在 DSH profile 的 `package.json` 里加 `dependencies["dsh-project-db"] = "file:<绝对路径>.tgz"`，并在 `dsh.profile.bundles` 追加 `"dsh-project-db"`，然后在 profile 目录执行 `pnpm install`（装前先备份 `package.json`）。
+   - **直接用目录（开发调试）**：把整个 `dsh-project-db/` 目录放进 profile 的插件位置。
+
+   注意：tgz **不含** `node_modules`，`mysql2` / `pg` 需要在宿主 profile 内可解析（见下一条）。
 2. 确认宿主 profile 内可解析 `mysql2` 与 `pg`（插件按需动态加载，缺失时返回 `DRIVER_MISSING` 而不是启动失败）。
 3. 使用飞书文档需要本机安装并登录 `lark-cli`：`npm install -g @larksuite/cli`，然后 `lark-cli auth login`；插件只调用 CLI，不保存飞书 token，也不自动申请 scope（缺少 `search:docs:read` 时检索会给出可读提示）。
 4. 重启 DSH（或重新加载插件）；左侧导航出现「项目数据库 / 代码拉取」入口，主面板内有「数据库」「代码拉取」「代码分析」「飞书文档」「助手」五个页签。
