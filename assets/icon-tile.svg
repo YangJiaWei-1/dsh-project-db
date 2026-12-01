@@ -1,0 +1,19 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <!-- Storefront tile for dsh-project-db: 180x180 square, safe down to ~96px. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="38" fill="url(#bg)"/>
+  <g transform="translate(37.2,37.2) scale(4.4)" fill="none" stroke="#FFFFFF"
+     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" color="#FFFFFF">
+    <ellipse cx="9" cy="6" rx="6" ry="2.6"/>
+    <path d="M3 6v6c0 1.44 2.69 2.6 6 2.6s6-1.16 6-2.6V6"/>
+    <path d="M3 12v5.4C3 18.84 5.69 20 9 20c1.45 0 2.8-.22 3.9-.6"/>
+    <circle cx="18" cy="9" r="2.2"/>
+    <circle cx="18" cy="18" r="2.2"/>
+    <path d="M18 11.2v4.6"/>
+  </g>
+</svg>
