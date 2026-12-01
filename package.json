@@ -1,7 +1,6 @@
 {
   "name": "dsh-project-db",
-  "version": "1.0.1",
-  "private": true,
+  "version": "1.0.0",
   "type": "module",
   "description": "DSH plugin: project-scoped read-only database browsing/query, Git repository clone, and Feishu docs/base read with gated writes via lark-cli.",
   "license": "Apache-2.0",
