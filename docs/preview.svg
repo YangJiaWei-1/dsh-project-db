@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" role="img" aria-label="dsh-project-db 架构">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eef2f7"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="920" height="440" fill="url(#bg)" rx="14"/>
+  <text x="40" y="52" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#0f172a">dsh-project-db · 第一版架构</text>
+  <text x="40" y="78" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#64748b">项目级只读数据库 + Git 仓库拉取 · 单插件、单面板、共享授权与审计</text>
+
+  <!-- Client -->
+  <rect x="40" y="110" width="250" height="280" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="60" y="140" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#1e293b">Web 面板 client.js</text>
+  <rect x="60" y="158" width="210" height="46" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="76" y="186" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#3730a3">侧栏入口 + 主面板双页签</text>
+  <rect x="60" y="216" width="210" height="60" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="76" y="240" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#334155">数据库：连接 / 结构 / SQL</text>
+  <text x="76" y="262" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#334155">代码拉取：地址 / 路径 / 进度</text>
+  <rect x="60" y="290" width="210" height="78" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="76" y="314" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#334155">口令加密导入 / 导出</text>
+  <text x="76" y="336" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#334155">分页预览 · 多标签 SQL</text>
+  <text x="76" y="358" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#334155">CSV / JSON 导出</text>
+
+  <!-- Host -->
+  <rect x="340" y="110" width="290" height="280" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="360" y="140" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#1e293b">宿主 host/</text>
+  <rect x="360" y="158" width="250" height="44" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="376" y="185" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#065f46">HTTP 前缀路由 /api/dsh-project-db/v1</text>
+  <rect x="360" y="212" width="250" height="44" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="376" y="239" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#065f46">6 个对话工具（UI 同源授权）</text>
+  <rect x="360" y="266" width="250" height="44" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="376" y="293" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#9a3412">项目上下文 + 只读授权 + 审计</text>
+  <rect x="360" y="320" width="250" height="48" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="376" y="340" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#9a3412">SQL 状态机预检 · 会话级只读</text>
+  <text x="376" y="358" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#9a3412">git 能力检测 / clone 任务</text>
+
+  <!-- Data -->
+  <rect x="690" y="110" width="190" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="708" y="140" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#1e293b">数据目录</text>
+  <text x="708" y="166" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#475569">connections.json</text>
+  <text x="708" y="188" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#475569">secrets.json + key（0600）</text>
+  <text x="708" y="210" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#475569">grants.json · audit.jsonl</text>
+
+  <rect x="690" y="260" width="190" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="708" y="290" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#1e293b">外部系统</text>
+  <text x="708" y="316" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#475569">MySQL / PostgreSQL</text>
+  <text x="708" y="338" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#475569">只读账号 · TLS 可配置</text>
+  <text x="708" y="360" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#475569">git + credential helper</text>
+
+  <!-- arrows -->
+  <line x1="290" y1="250" x2="340" y2="250" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="296" y="240" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5" fill="#64748b">HTTPS</text>
+  <line x1="630" y1="180" x2="690" y2="180" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="630" y1="300" x2="690" y2="300" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="636" y="292" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5" fill="#64748b">只读</text>
+</svg>

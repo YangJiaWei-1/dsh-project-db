@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Project DB / Code Pull / Feishu Docs",
+    "description": "Project-scoped read-only database browsing, Git clone, and Feishu docs read/controlled write via lark-cli (revision-locked document edits with one-click revert, bitable pre-write snapshots). Host encrypts DB passwords; Feishu writes need a per-document grant plus explicit confirmation.",
+    "detail": "docs/DETAIL.md"
+  }
+}

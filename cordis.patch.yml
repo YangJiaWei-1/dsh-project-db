@@ -1,0 +1,6 @@
+# dsh-project-db bundle patch
+# Registers the host plugin row. Data lives in the host-side data directory
+# (default: <DSH_HOME>/project-db), never in this profile file.
+- insert:
+    - id: project-db
+      name: dsh-project-db

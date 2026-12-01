@@ -1,0 +1,37 @@
+# --- Node / 依赖 ---
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# --- 打包产物（npm pack / release.mjs 生成）---
+*.tgz
+*.tar.gz
+
+# --- 插件运行时数据（绝不入库：含加密口令、授权、审计）---
+project-db/
+**/project-db/
+secrets.json
+secrets.key
+grants.json
+connections.json
+query-history.json
+feishu-*.json
+feishu-artifacts/
+audit.jsonl
+audit.jsonl.*
+
+# --- 本地/临时 ---
+.DS_Store
+Thumbs.db
+*.local
+*.log
+coverage/
+.nyc_output/
+
+# --- 编辑器 ---
+.vscode/
+.idea/
+
+# --- 本地样式开发/预览产物（整目录不入库，本地文件保留）---
+.preview/
